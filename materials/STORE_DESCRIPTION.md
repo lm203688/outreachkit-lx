@@ -1,17 +1,17 @@
 # OutreachKit
 
 ## One-line pitch
-Local cold email & follow-up sequences. Build a prospect list locally, then generate personalized cold emails and follow-up sequences with your own Gemini key. Export text/CSV and send from your own mailbox. No servers, no accounts, no telemetry.
+Local cold email & follow-up sequences. Build your prospect list on-device, generate personalized emails with your own Gemini key, export and send from your own mailbox. No servers, no accounts, no telemetry.
 
 ## Highlights
-- **Prospect list stays local**: IndexedDB, nothing uploaded.
-- **BYOK AI personalization**: your own Gemini key — we are not in the middle.
-- **Sequences built in**: cold email, follow-up, icebreaker.
-- **Export + send from your own mailbox**: v1 does not send.
+- **List stays local**: contacts live in IndexedDB on your device; nothing is uploaded to us.
+- **BYOK AI**: email personalization with your own Gemini key — we are not in the middle.
+- **Sequence templates**: cold email, follow-up, icebreaker.
+- **Export only, v1**: you paste the draft into your own mailbox and send.
 - **One-time price**: $24, no subscription.
 
 ## Description
-OutreachKit is a local cold email workspace. Add contacts (name, email, company, context), pick a sequence (cold email, follow-up, icebreaker), and generate a personalized email with AI using your own key. Export text or CSV and send from your own mailbox. Your prospect list stays on your device. AI features use a bring-your-own-key model: requests go directly from your browser to Google; we are not in the middle, we do not store your key, and your key is held only for the session. Free plan: manual email drafts (up to 10/month) + AI personalization (up to 20/month). Pro ($24 once): no monthly limits. No servers, no accounts, no telemetry.
+OutreachKit is a local cold email workspace for freelancers, consultants, and small agencies. Add contacts, pick a sequence, and generate a personalized email with AI. Export text or CSV, then send from your own mailbox. Your list stays local by default; when you generate an email, only the current contact and context go from your browser to your provider (your key). We are not in the middle. AI features use a bring-your-own-key model: requests go directly from your browser to Google; we are not in the middle, we do not store your key, and your key is held only for the session. Free plan: manual email drafts (up to 10/month) and AI personalization (up to 20/month). Pro ($24 once): no monthly limits. No servers, no accounts, no telemetry.
 
 ## Keywords
 cold email, outreach, follow-up, sequence, sales, b2b, local, privacy, ai email
