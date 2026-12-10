@@ -6,7 +6,7 @@ Build a prospect list locally, then generate personalized cold emails and follow
 - Sequence templates: cold email, follow-up, icebreaker
 - AI personalization per contact with your own Gemini key
 - Preview + copy or export text/CSV — you send from your own mailbox
-- IndexedDB local storage — your prospect list never leaves your device
+- IndexedDB local storage — your prospect list stays local by default
 - Installable PWA (Windows, macOS, Linux, Android, iOS browsers)
 ## Privacy
 All data stays on your device. No servers, no accounts, no telemetry. AI features use your own key (Google Gemini (bring your own key)): requests go directly from your browser to the provider you configure. We are not in the middle.
