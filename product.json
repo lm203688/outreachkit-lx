@@ -1,0 +1,53 @@
+{
+  "name": "OutreachKit",
+  "shortName": "OutreachKit",
+  "tagline": "Local cold email & follow-up sequences",
+  "description": "Build a prospect list locally, then generate personalized cold emails and follow-up sequences with your own Gemini key. Export text/CSV and send from your own mailbox. No servers, no accounts, no telemetry.",
+  "theme": "#2563eb",
+  "category": "Productivity",
+  "price": "24",
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "doc",
+  "free": { "text": "Manual email drafts (up to 10/month) + AI personalization (up to 20/month)", "aiLimit": "up to 20 AI emails per month" },
+  "pro": { "text": "Everything in Free, no monthly limits", "price": "$24 once" },
+  "features": [
+    "Add contacts locally: name, email, company, context",
+    "Sequence templates: cold email, follow-up, icebreaker",
+    "AI personalization per contact with your own Gemini key",
+    "Preview + copy or export text/CSV — you send from your own mailbox",
+    "IndexedDB local storage — your prospect list never leaves your device",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB), zero upload" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini — we are not in the middle" },
+    { "label": "Export", "value": "Text + CSV" },
+    { "label": "Price", "value": "$24 one-time (Pro); Free tier with soft monthly limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "OutreachKit vs cold email SaaS",
+    "headers": ["OutreachKit", "Cold email SaaS"],
+    "rows": [
+      ["$24 once", "$358–500/month (Instantly top tiers)"],
+      ["List stays on your device", "List uploaded to their cloud"],
+      ["Export + send from your own mailbox", "Their sending infra + domain warmup"]
+    ]
+  },
+  "faq": [
+    { "q": "Does it send emails for me?", "a": "No. v1 generates and exports; you paste the draft into your own mailbox and send. This keeps your sending reputation in your hands." },
+    { "q": "Where is my prospect list stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and the list never leaves your device." },
+    { "q": "Does it use AI?", "a": "Yes — email personalization with your own Gemini key. Requests go directly from your browser to Google; we are not in the middle." },
+    { "q": "What does Pro cost?", "a": "$24 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + local-first prospect list + BYOK personalization.",
+  "keywords": ["cold email", "outreach", "follow-up", "sequence", "sales", "b2b", "local", "privacy", "ai email"],
+  "jsonldType": "SoftwareApplication",
+  "social": "OutreachKit: local cold email & follow-up sequences, $24 once, zero upload.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": [
+    { "name": "GigPipeline (Notion CRM)", "url": "", "note": "link added at release" },
+    { "name": "Cold email sequence template (Notion)", "url": "", "note": "link added at release" }
+  ]
+}
