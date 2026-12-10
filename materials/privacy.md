@@ -11,5 +11,8 @@ AI features (when enabled) use a bring-your-own-key model: requests go directly 
 ## Export
 Exported files (text/CSV) leave your device only when you choose to download or share them.
 
+## Sending
+OutreachKit v1 does not send email. You export the draft and send it from your own mailbox, under your own sending policies.
+
 ## Changes
 If this policy changes, the updated version is published with the app.
